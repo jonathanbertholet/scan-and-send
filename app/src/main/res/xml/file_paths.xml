@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Expose the scans directory so PDFs can be shared via email intents -->
+    <files-path
+        name="scans"
+        path="scans/" />
+</paths>

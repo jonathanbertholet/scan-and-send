@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backup rules for Android 11 (API 30) and below.
+     Only listed paths are backed up; scanned PDFs in scans/ are implicitly excluded. -->
+<full-backup-content>
+    <include domain="file" path="datastore/" />
+    <include domain="database" path="scan_mailer_db" />
+</full-backup-content>
