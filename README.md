@@ -2,6 +2,8 @@
 
 Android app for capturing document scans (camera) and sending them—for example via email—with a Compose-based UI.
 
+**Repository:** [github.com/jonathanbertholet/scan-and-send](https://github.com/jonathanbertholet/scan-and-send)
+
 - **Minimum SDK:** 29  
 - **Namespace / application ID:** `com.scanandmail.app`
 
